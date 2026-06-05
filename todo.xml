@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<todos>
+  <todo id="1">
+    <naslov>Kupi namirnice</naslov>
+    <opis>Mlijeko, kruh, jaja, povrće</opis>
+    <prioritet>visoko</prioritet>
+    <datum>2026-05-31</datum>
+    <gotovo>false</gotovo>
+  </todo>
+  <todo id="2">
+    <naslov>Jutarnji trening</naslov>
+    <opis>30 minuta istezanja i kardio</opis>
+    <prioritet>srednje</prioritet>
+    <datum>2026-05-31</datum>
+    <gotovo>false</gotovo>
+  </todo>
+  <todo id="3">
+    <naslov>Odgovori na mail-ove</naslov>
+    <opis>Provjeri inbox i odgovori na nepročitane poruke</opis>
+    <prioritet>visoko</prioritet>
+    <datum>2026-05-31</datum>
+    <gotovo>true</gotovo>
+  </todo>
+  
+  
+  
+</todos>
